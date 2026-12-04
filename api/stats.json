@@ -1,6 +1,6 @@
 {
  "_readme": "中国彩票开奖数据API。latest=每彩种最新一期; recent=每彩种最新10期(新→旧)。单彩种30期: api/ssq.json, api/dlt.json, api/p5.json; 预计算统计(频率/遗漏/卡方): api/stats.json; 按年切片历史: api/history.json; 全部历史: data/{ssq,dlt,p5}_all.json (字段: i=期号,d=日期,n=号码,pool=奖池,sales=销售额,p1c/p1a/p2c/p2a=奖级注数与奖金)。",
- "_updated": "2026-12-03 16:16",
+ "_updated": "2026-12-04 21:47",
  "games": {
   "ssq": {
    "name": "双色球",
@@ -751,40 +751,40 @@
   "p5": {
    "name": "排列五",
    "rule": "5个号码(0-9)",
-   "total_draws": 7798,
+   "total_draws": 7799,
    "front": {
     "numbers": [
      {
       "number": 4,
-      "count": 4100,
+      "count": 4101,
       "percent": 10.52,
-      "current_miss": 2,
+      "current_miss": 0,
       "max_miss": 15
      },
      {
       "number": 9,
       "count": 3964,
       "percent": 10.17,
-      "current_miss": 1,
+      "current_miss": 2,
       "max_miss": 15
      },
      {
       "number": 8,
-      "count": 3958,
+      "count": 3959,
       "percent": 10.15,
-      "current_miss": 1,
+      "current_miss": 0,
       "max_miss": 20
      },
      {
       "number": 2,
-      "count": 3931,
-      "percent": 10.08,
+      "count": 3933,
+      "percent": 10.09,
       "current_miss": 0,
       "max_miss": 17
      },
      {
       "number": 3,
-      "count": 3925,
+      "count": 3926,
       "percent": 10.07,
       "current_miss": 0,
       "max_miss": 17
@@ -793,43 +793,43 @@
       "number": 5,
       "count": 3860,
       "percent": 9.9,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 15
      },
      {
       "number": 6,
       "count": 3844,
       "percent": 9.86,
-      "current_miss": 2,
+      "current_miss": 3,
       "max_miss": 15
      },
      {
       "number": 1,
       "count": 3823,
-      "percent": 9.81,
-      "current_miss": 1,
+      "percent": 9.8,
+      "current_miss": 2,
       "max_miss": 13
      },
      {
       "number": 7,
       "count": 3810,
       "percent": 9.77,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 20
      },
      {
       "number": 0,
       "count": 3775,
       "percent": 9.68,
-      "current_miss": 3,
+      "current_miss": 4,
       "max_miss": 16
      }
     ],
     "expected_percent": 10.0,
     "chi2_test": {
-     "chi2": 21.4,
+     "chi2": 21.57,
      "df": 9,
-     "p_value_approx": 0.0111,
+     "p_value_approx": 0.0104,
      "note": "p>0.05 表示与均匀分布无显著差异(随机性正常)"
     }
    },
@@ -837,8 +837,8 @@
     "min": 2,
     "max": 44,
     "mean": 22.6,
-    "current": 22,
-    "current_date": "2026-12-03"
+    "current": 19,
+    "current_date": "2026-12-04"
    },
    "odd_even": {
     "avg_odd_in_front": 2.49
