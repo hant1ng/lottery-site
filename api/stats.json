@@ -1,250 +1,250 @@
 {
  "_readme": "中国彩票开奖数据API。latest=每彩种最新一期; recent=每彩种最新10期(新→旧)。单彩种30期: api/ssq.json, api/dlt.json, api/p5.json; 预计算统计(频率/遗漏/卡方): api/stats.json; 按年切片历史: api/history.json; 全部历史: data/{ssq,dlt,p5}_all.json (字段: i=期号,d=日期,n=号码,pool=奖池,sales=销售额,p1c/p1a/p2c/p2a=奖级注数与奖金)。",
- "_updated": "2026-12-21 21:55",
+ "_updated": "2026-12-22 20:11",
  "games": {
   "ssq": {
    "name": "双色球",
    "rule": "6个号码(1-33) + 1个号码(1-16)",
-   "total_draws": 3543,
+   "total_draws": 3544,
    "front": {
     "numbers": [
      {
       "number": 14,
       "count": 699,
       "percent": 3.29,
-      "current_miss": 1,
+      "current_miss": 2,
       "max_miss": 33
      },
      {
       "number": 22,
       "count": 690,
-      "percent": 3.25,
-      "current_miss": 1,
+      "percent": 3.24,
+      "current_miss": 2,
       "max_miss": 42
      },
      {
       "number": 26,
       "count": 685,
       "percent": 3.22,
-      "current_miss": 11,
+      "current_miss": 12,
       "max_miss": 34
      },
      {
       "number": 1,
       "count": 684,
       "percent": 3.22,
-      "current_miss": 4,
+      "current_miss": 5,
       "max_miss": 26
      },
      {
       "number": 17,
-      "count": 676,
+      "count": 677,
       "percent": 3.18,
-      "current_miss": 3,
+      "current_miss": 0,
       "max_miss": 29
      },
      {
       "number": 6,
       "count": 675,
-      "percent": 3.18,
-      "current_miss": 6,
+      "percent": 3.17,
+      "current_miss": 7,
       "max_miss": 28
      },
      {
       "number": 18,
       "count": 672,
       "percent": 3.16,
-      "current_miss": 6,
+      "current_miss": 7,
       "max_miss": 33
      },
      {
       "number": 2,
       "count": 669,
       "percent": 3.15,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 26
      },
      {
       "number": 32,
       "count": 668,
       "percent": 3.14,
-      "current_miss": 1,
+      "current_miss": 2,
       "max_miss": 29
      },
      {
       "number": 7,
       "count": 662,
       "percent": 3.11,
-      "current_miss": 3,
+      "current_miss": 4,
       "max_miss": 24
+     },
+     {
+      "number": 10,
+      "count": 661,
+      "percent": 3.11,
+      "current_miss": 0,
+      "max_miss": 40
      },
      {
       "number": 20,
       "count": 661,
       "percent": 3.11,
-      "current_miss": 5,
+      "current_miss": 6,
       "max_miss": 42
      },
      {
-      "number": 10,
-      "count": 660,
+      "number": 9,
+      "count": 659,
       "percent": 3.1,
-      "current_miss": 1,
-      "max_miss": 40
+      "current_miss": 0,
+      "max_miss": 28
      },
      {
       "number": 27,
       "count": 659,
       "percent": 3.1,
-      "current_miss": 2,
+      "current_miss": 3,
       "max_miss": 26
-     },
-     {
-      "number": 9,
-      "count": 658,
-      "percent": 3.1,
-      "current_miss": 1,
-      "max_miss": 28
      },
      {
       "number": 8,
       "count": 653,
       "percent": 3.07,
-      "current_miss": 7,
+      "current_miss": 8,
       "max_miss": 37
      },
      {
       "number": 30,
       "count": 650,
       "percent": 3.06,
-      "current_miss": 2,
+      "current_miss": 3,
       "max_miss": 32
      },
      {
       "number": 13,
       "count": 648,
       "percent": 3.05,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 28
      },
      {
       "number": 19,
-      "count": 647,
-      "percent": 3.04,
-      "current_miss": 8,
+      "count": 648,
+      "percent": 3.05,
+      "current_miss": 0,
       "max_miss": 27
      },
      {
       "number": 3,
       "count": 646,
       "percent": 3.04,
-      "current_miss": 4,
+      "current_miss": 5,
       "max_miss": 32
      },
      {
       "number": 4,
       "count": 635,
       "percent": 2.99,
-      "current_miss": 1,
+      "current_miss": 2,
       "max_miss": 47
      },
      {
       "number": 5,
       "count": 635,
       "percent": 2.99,
-      "current_miss": 4,
+      "current_miss": 5,
       "max_miss": 43
      },
      {
       "number": 12,
       "count": 629,
       "percent": 2.96,
-      "current_miss": 6,
+      "current_miss": 7,
       "max_miss": 30
      },
      {
       "number": 25,
       "count": 629,
       "percent": 2.96,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 40
      },
      {
       "number": 16,
       "count": 623,
       "percent": 2.93,
-      "current_miss": 7,
+      "current_miss": 8,
       "max_miss": 34
      },
      {
       "number": 15,
       "count": 622,
       "percent": 2.93,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 32
      },
      {
       "number": 11,
       "count": 619,
       "percent": 2.91,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 30
      },
      {
       "number": 24,
       "count": 619,
       "percent": 2.91,
-      "current_miss": 8,
+      "current_miss": 9,
       "max_miss": 25
      },
      {
       "number": 31,
       "count": 608,
       "percent": 2.86,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 31
      },
      {
       "number": 23,
       "count": 605,
       "percent": 2.85,
-      "current_miss": 7,
+      "current_miss": 8,
       "max_miss": 30
      },
      {
       "number": 29,
-      "count": 601,
+      "count": 602,
       "percent": 2.83,
-      "current_miss": 9,
+      "current_miss": 0,
       "max_miss": 42
      },
      {
       "number": 21,
       "count": 600,
       "percent": 2.82,
-      "current_miss": 3,
+      "current_miss": 4,
       "max_miss": 33
      },
      {
       "number": 28,
       "count": 587,
       "percent": 2.76,
-      "current_miss": 5,
+      "current_miss": 6,
       "max_miss": 34
      },
      {
       "number": 33,
-      "count": 584,
+      "count": 585,
       "percent": 2.75,
-      "current_miss": 5,
+      "current_miss": 0,
       "max_miss": 36
      }
     ],
     "expected_percent": 3.03,
     "chi2_test": {
-     "chi2": 46.67,
+     "chi2": 46.54,
      "df": 32,
-     "p_value_approx": 0.0453,
+     "p_value_approx": 0.0465,
      "note": "p>0.05 表示与均匀分布无显著差异(随机性正常)"
     }
    },
@@ -254,120 +254,120 @@
       "number": 1,
       "count": 240,
       "percent": 6.77,
-      "current_miss": 5,
+      "current_miss": 6,
       "max_miss": 86
      },
      {
       "number": 15,
       "count": 238,
       "percent": 6.72,
-      "current_miss": 15,
+      "current_miss": 16,
       "max_miss": 83
      },
      {
       "number": 16,
       "count": 238,
       "percent": 6.72,
-      "current_miss": 38,
+      "current_miss": 39,
       "max_miss": 68
      },
      {
       "number": 12,
-      "count": 230,
-      "percent": 6.49,
-      "current_miss": 9,
+      "count": 231,
+      "percent": 6.52,
+      "current_miss": 0,
       "max_miss": 92
      },
      {
       "number": 11,
       "count": 229,
       "percent": 6.46,
-      "current_miss": 14,
+      "current_miss": 15,
       "max_miss": 107
      },
      {
       "number": 3,
       "count": 221,
       "percent": 6.24,
-      "current_miss": 7,
+      "current_miss": 8,
       "max_miss": 86
      },
      {
       "number": 14,
       "count": 221,
       "percent": 6.24,
-      "current_miss": 0,
+      "current_miss": 1,
       "max_miss": 94
      },
      {
       "number": 5,
       "count": 220,
       "percent": 6.21,
-      "current_miss": 10,
+      "current_miss": 11,
       "max_miss": 64
      },
      {
       "number": 4,
       "count": 219,
       "percent": 6.18,
-      "current_miss": 27,
+      "current_miss": 28,
       "max_miss": 112
      },
      {
       "number": 6,
       "count": 219,
       "percent": 6.18,
-      "current_miss": 37,
+      "current_miss": 38,
       "max_miss": 90
      },
      {
       "number": 7,
       "count": 219,
       "percent": 6.18,
-      "current_miss": 48,
+      "current_miss": 49,
       "max_miss": 90
      },
      {
       "number": 9,
       "count": 217,
       "percent": 6.12,
-      "current_miss": 22,
+      "current_miss": 23,
       "max_miss": 94
      },
      {
       "number": 2,
       "count": 212,
       "percent": 5.98,
-      "current_miss": 6,
+      "current_miss": 7,
       "max_miss": 112
      },
      {
       "number": 8,
       "count": 208,
       "percent": 5.87,
-      "current_miss": 2,
+      "current_miss": 3,
       "max_miss": 94
      },
      {
       "number": 10,
       "count": 207,
       "percent": 5.84,
-      "current_miss": 1,
+      "current_miss": 2,
       "max_miss": 62
      },
      {
       "number": 13,
       "count": 205,
-      "percent": 5.79,
-      "current_miss": 13,
+      "percent": 5.78,
+      "current_miss": 14,
       "max_miss": 84
      }
     ],
     "expected_percent": 6.25,
     "chi2_test": {
-     "chi2": 8.18,
+     "chi2": 8.26,
      "df": 15,
-     "p_value_approx": 0.9164,
+     "p_value_approx": 0.913,
      "note": "p>0.05 表示与均匀分布无显著差异(随机性正常)"
     }
    },
@@ -375,8 +375,8 @@
     "min": 29,
     "max": 172,
     "mean": 101.0,
-    "current": 97,
-    "current_date": "2026-12-20"
+    "current": 117,
+    "current_date": "2026-12-22"
    },
    "odd_even": {
     "avg_odd_in_front": 3.04
@@ -751,26 +751,26 @@
   "p5": {
    "name": "排列五",
    "rule": "5个号码(0-9)",
-   "total_draws": 7816,
+   "total_draws": 7817,
    "front": {
     "numbers": [
      {
       "number": 4,
-      "count": 4111,
+      "count": 4112,
       "percent": 10.52,
       "current_miss": 0,
       "max_miss": 15
      },
      {
       "number": 9,
-      "count": 3973,
+      "count": 3974,
       "percent": 10.17,
-      "current_miss": 2,
+      "current_miss": 0,
       "max_miss": 15
      },
      {
       "number": 8,
-      "count": 3969,
+      "count": 3970,
       "percent": 10.16,
       "current_miss": 0,
       "max_miss": 20
@@ -779,19 +779,19 @@
       "number": 2,
       "count": 3940,
       "percent": 10.08,
-      "current_miss": 2,
+      "current_miss": 3,
       "max_miss": 17
      },
      {
       "number": 3,
-      "count": 3932,
+      "count": 3933,
       "percent": 10.06,
-      "current_miss": 1,
+      "current_miss": 0,
       "max_miss": 17
      },
      {
       "number": 5,
-      "count": 3873,
+      "count": 3874,
       "percent": 9.91,
       "current_miss": 0,
       "max_miss": 15
@@ -800,36 +800,36 @@
       "number": 6,
       "count": 3848,
       "percent": 9.85,
-      "current_miss": 2,
+      "current_miss": 3,
       "max_miss": 15
      },
      {
       "number": 1,
       "count": 3836,
-      "percent": 9.82,
-      "current_miss": 0,
+      "percent": 9.81,
+      "current_miss": 1,
       "max_miss": 13
      },
      {
       "number": 7,
       "count": 3817,
       "percent": 9.77,
-      "current_miss": 1,
+      "current_miss": 2,
       "max_miss": 20
      },
      {
       "number": 0,
       "count": 3781,
-      "percent": 9.68,
-      "current_miss": 0,
+      "percent": 9.67,
+      "current_miss": 1,
       "max_miss": 16
      }
     ],
     "expected_percent": 10.0,
     "chi2_test": {
-     "chi2": 21.79,
+     "chi2": 21.96,
      "df": 9,
-     "p_value_approx": 0.0097,
+     "p_value_approx": 0.0091,
      "note": "p>0.05 表示与均匀分布无显著差异(随机性正常)"
     }
    },
@@ -837,8 +837,8 @@
     "min": 2,
     "max": 44,
     "mean": 22.6,
-    "current": 18,
-    "current_date": "2026-12-21"
+    "current": 29,
+    "current_date": "2026-12-22"
    },
    "odd_even": {
     "avg_odd_in_front": 2.49
